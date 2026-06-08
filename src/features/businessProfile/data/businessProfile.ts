@@ -113,6 +113,10 @@ export const businessProfile: BusinessProfile = {
       question: 'What payment methods does AdxVenture UAE accept?',
       answer: 'AdxVenture UAE accepts the following payment methods: Credit Card, Net Banking, UPI, Cash, Debit Card. This provides flexibility and convenience for all customers.',
     },
+    {
+      question: 'What type of business is AdxVenture UAE?',
+      answer: 'AdxVenture UAE is a Digital Marketing Agency located in dubai. They are committed to providing quality digital marketing agency services to their customers.',
+    },
     
   ],
   overviewTitle: 'OVERVIEW',
